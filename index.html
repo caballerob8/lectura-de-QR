@@ -104,8 +104,8 @@
   // Pega aquí la URL de la aplicación web de Apps Script (termina en /exec)
   const URL_API = 'https://script.google.com/macros/s/AKfycbwgXVRWr2PNkisd3wcjPu7KoxtcizX0SDlzfJ_kvaK0mkEY3BsEbUghYVTuMW3shYGyjg/exec';
 
-  const PAUSA_MS = 2500;        // tiempo mínimo entre un escaneo y el siguiente
-  const IGNORAR_REPETIDO_MS = 8000; // mismo QR frente a la cámara: no volver a contarlo
+  const PAUSA_MS = 1500;        // tiempo mínimo entre un escaneo y el siguiente
+  const IGNORAR_REPETIDO_MS = 2000; // mismo QR frente a la cámara: no volver a contarlo
 
   const $ = (id) => document.getElementById(id);
   const lector = new Html5Qrcode('visor');
