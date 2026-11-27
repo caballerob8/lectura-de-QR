@@ -163,7 +163,7 @@
     try {
       await lector.start(
         { facingMode: 'environment' },
-        { fps: 10, qrbox: { width: 240, height: 240 } },
+        { fps: 10, aspectRatio: 1.0, qrbox: function (ancho, alto) { var lado = Math.floor(Math.min(ancho, alto) * 0.75); return { width: lado, height: lado }; } },
         alLeer,
         function () {}
       );
